@@ -44,7 +44,7 @@ const Navbar = () => {
         </button>
 
         {/* Center Logo */}
-        <Link href="/" className="flex justify-center">
+        <Link href="/" className="flex justify-center items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/kayanest_Logo.svg"
@@ -58,6 +58,9 @@ const Navbar = () => {
         {/* User + Button */}
         <div className="flex items-center space-x-4">
           <UserCircle className="cursor-pointer" />
+          <Link href="/login" className="font-semibold hover:underline">
+            Login
+          </Link>
           <Button size="sm" variant="outline" className="cursor-pointer">
             List your house
           </Button>

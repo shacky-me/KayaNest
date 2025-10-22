@@ -15,7 +15,7 @@ const PopularLocations = () => {
       description:
         "The vibrant capital. From Westlands to Karen, endless opportunities await.",
       trending: true,
-      size: "large",
+      size: "medium",
     },
     {
       id: 2,
@@ -26,7 +26,7 @@ const PopularLocations = () => {
       description:
         "Coastal paradise. Ocean breezes and Swahili heritage meet modern living.",
       trending: true,
-      size: "large",
+      size: "medium",
     },
     {
       id: 3,
@@ -81,23 +81,12 @@ const PopularLocations = () => {
   ];
 
   return (
-    <section className="py-20 bg-linear-to-b from-amber-50 to-white relative overflow-hidden">
-      {/* Decorative map-like pattern */}
-      <div className="absolute inset-0 opacity-5">
-        <div
-          className="absolute inset-0"
-          style={{
-            backgroundImage: `radial-gradient(circle at 2px 2px, rgba(139, 69, 19, 0.3) 1px, transparent 0)`,
-            backgroundSize: "40px 40px",
-          }}
-        ></div>
-      </div>
-
+    <section className="py-20 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <div className="inline-block mb-4">
-            <div className="h-1 w-16 bg-amber-600 mx-auto mb-4"></div>
+            <div className="h-1 w-16 bg-gray-800 mx-auto mb-4"></div>
           </div>
           <h2 className="text-4xl lg:text-5xl font-bold text-stone-900 mb-4">
             Discover Kenya, County by County
@@ -119,10 +108,10 @@ const PopularLocations = () => {
                 key={location.id}
                 onMouseEnter={() => setActiveLocation(location.id)}
                 onMouseLeave={() => setActiveLocation(null)}
-                className={`group relative bg-white rounded-lg overflow-hidden border-2 border-stone-200 hover:border-amber-600 transition-all duration-300 cursor-pointer hover:shadow-2xl ${cardHeight}`}
+                className={`group relative bg-white rounded-lg overflow-hidden border-2 border-stone-200 hover:border-gray-800 transition-all duration-300 cursor-pointer hover:shadow-2xl ${cardHeight}`}
               >
                 {/* Background Pattern */}
-                <div className="absolute inset-0 bg-gradient-to-br from-amber-50 to-stone-50 opacity-50"></div>
+                <div className="absolute inset-0 bg-gradient-to-br from-gray-50 to-stone-50 opacity-50"></div>
 
                 {/* Content */}
                 <div className="relative p-6 h-full flex flex-col justify-between">
@@ -130,11 +119,11 @@ const PopularLocations = () => {
                     {/* Header */}
                     <div className="flex items-start justify-between mb-4">
                       <div className="flex items-center gap-2">
-                        <div className="w-10 h-10 bg-amber-100 rounded-full flex items-center justify-center group-hover:bg-amber-200 transition-colors duration-300">
-                          <MapPin className="w-5 h-5 text-amber-700" />
+                        <div className="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center group-hover:bg-gray-200 transition-colors duration-300">
+                          <MapPin className="w-5 h-5 text-gray-700" />
                         </div>
                         {location.trending && (
-                          <div className="flex items-center gap-1 bg-amber-600 text-white text-xs font-semibold px-2 py-1 rounded-full">
+                          <div className="flex items-center gap-1 bg-gray-800 text-white text-xs font-semibold px-2 py-1 rounded-full">
                             <TrendingUp className="w-3 h-3" />
                             <span>Trending</span>
                           </div>
@@ -143,7 +132,7 @@ const PopularLocations = () => {
                     </div>
 
                     {/* Location Name */}
-                    <h3 className="text-2xl lg:text-3xl font-bold text-stone-900 mb-1 group-hover:text-amber-700 transition-colors duration-300">
+                    <h3 className="text-2xl lg:text-3xl font-bold text-stone-900 mb-1 group-hover:text-gray-800 transition-colors duration-300">
                       {location.name}
                     </h3>
                     <p className="text-sm text-stone-500 mb-4">
@@ -172,14 +161,14 @@ const PopularLocations = () => {
                         <div className="text-stone-500 text-xs mb-1">
                           Avg. Price
                         </div>
-                        <div className="text-xl font-bold text-amber-700">
+                        <div className="text-xl font-bold text-gray-800">
                           {location.avgPrice}
                         </div>
                       </div>
                     </div>
 
                     {/* CTA */}
-                    <button className="w-full flex items-center justify-between bg-stone-900 group-hover:bg-amber-700 text-white px-4 py-3 rounded-lg transition-all duration-300">
+                    <button className="w-full flex items-center justify-between bg-stone-900 group-hover:bg-gray-800 text-white px-4 py-3 rounded-lg transition-all duration-300">
                       <span className="font-semibold">
                         Explore {location.name}
                       </span>
@@ -193,7 +182,7 @@ const PopularLocations = () => {
                 </div>
 
                 {/* Decorative corner */}
-                <div className="absolute top-0 right-0 w-20 h-20 bg-amber-200 rounded-bl-full opacity-10 group-hover:opacity-20 transition-opacity duration-300"></div>
+                <div className="absolute top-0 right-0 w-20 h-20 bg-gray-300 rounded-bl-full opacity-10 group-hover:opacity-20 transition-opacity duration-300"></div>
               </div>
             );
           })}
@@ -215,9 +204,9 @@ const PopularLocations = () => {
             {regions.map((region, index) => (
               <div
                 key={index}
-                className="group text-center p-6 bg-amber-50 hover:bg-amber-100 rounded-lg transition-colors duration-300 cursor-pointer border border-amber-100"
+                className="group text-center p-6 bg-gray-50 hover:bg-gray-100 rounded-lg transition-colors duration-300 cursor-pointer border border-gray-200"
               >
-                <div className="text-2xl font-bold text-amber-700 mb-2">
+                <div className="text-2xl font-bold text-gray-800 mb-2">
                   {region.name}
                 </div>
                 <div className="text-sm text-stone-600 mb-3">
@@ -237,7 +226,7 @@ const PopularLocations = () => {
         {/* Interactive Map CTA */}
         <div className="bg-linear-to-r from-stone-900 to-stone-800 rounded-lg p-8 lg:p-12 text-center text-white">
           <div className="max-w-2xl mx-auto">
-            <MapPin className="w-16 h-16 mx-auto mb-6 text-amber-400" />
+            <MapPin className="w-16 h-16 mx-auto mb-6 text-gray-400" />
             <h3 className="text-3xl font-bold mb-4">
               Can&apos;t Find Your County?
             </h3>
@@ -246,7 +235,7 @@ const PopularLocations = () => {
               explore properties in every corner of the country, from Turkana to
               Kwale.
             </p>
-            <button className="inline-flex items-center gap-2 px-8 py-4 bg-amber-600 hover:bg-amber-700 text-white font-semibold rounded-lg transition-colors duration-200">
+            <button className="inline-flex items-center gap-2 px-8 py-4 bg-gray-800 hover:bg-black text-white font-semibold rounded-lg transition-colors duration-200">
               <MapPin className="w-5 h-5" />
               <span>View Full Kenya Map</span>
             </button>
@@ -256,9 +245,9 @@ const PopularLocations = () => {
         {/* Decorative Pattern */}
         <div className="mt-12 flex justify-center">
           <div className="flex gap-2">
-            <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
-            <div className="w-2 h-2 bg-amber-500 rounded-full"></div>
-            <div className="w-2 h-2 bg-amber-400 rounded-full"></div>
+            <div className="w-2 h-2 bg-gray-800 rounded-full"></div>
+            <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+            <div className="w-2 h-2 bg-gray-400 rounded-full"></div>
           </div>
         </div>
       </div>

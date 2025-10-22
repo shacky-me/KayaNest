@@ -188,7 +188,7 @@ const FeaturedProperties = () => {
                       {property.price}
                     </p>
                   </div>
-                  <button className="px-4 py-2 bg-stone-900 text-white text-sm font-medium rounded-md hover:bg-amber-700 transition-colors duration-200">
+                  <button className="px-4 py-2 bg-stone-900 text-white text-sm font-medium rounded-md hover:bg-gray-700 transition-colors duration-200">
                     View Details
                   </button>
                 </div>

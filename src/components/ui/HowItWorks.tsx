@@ -37,16 +37,16 @@ const HowItWorks = () => {
   ];
 
   return (
-    <section className="py-20 bg-amber-50 relative overflow-hidden">
+    <section className="py-20 bg-[#fefefe] relative overflow-hidden">
       {/* Decorative Elements */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-amber-100 rounded-full opacity-20 -translate-y-1/2 translate-x-1/2"></div>
+      <div className="absolute top-0 right-0 w-96 h-96 bg-cyan-100 rounded-full opacity-20 -translate-y-1/2 translate-x-1/2"></div>
       <div className="absolute bottom-0 left-0 w-72 h-72 bg-stone-200 rounded-full opacity-20 translate-y-1/2 -translate-x-1/2"></div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16">
           <div className="inline-block mb-4">
-            <div className="h-1 w-16 bg-amber-600 mx-auto mb-4"></div>
+            <div className="h-1 w-16 bg-cyan-600 mx-auto mb-4"></div>
           </div>
           <h2 className="text-4xl lg:text-5xl font-bold text-stone-900 mb-4">
             Your Journey Home
@@ -78,12 +78,12 @@ const HowItWorks = () => {
                     {/* Icon Container */}
                     <div
                       className={`w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto ${
-                        isAmber ? "bg-amber-100" : "bg-stone-100"
+                        isAmber ? "bg-cyan-100" : "bg-stone-100"
                       }`}
                     >
                       <Icon
                         className={`w-8 h-8 ${
-                          isAmber ? "text-amber-700" : "text-stone-700"
+                          isAmber ? "text-cyan-700" : "text-stone-700"
                         }`}
                       />
                     </div>
@@ -92,7 +92,7 @@ const HowItWorks = () => {
                     <div className="absolute top-6 right-6">
                       <span
                         className={`text-5xl font-bold ${
-                          isAmber ? "text-amber-100" : "text-stone-100"
+                          isAmber ? "text-cyan-100" : "text-stone-100"
                         }`}
                       >
                         {step.id}
@@ -114,7 +114,7 @@ const HowItWorks = () => {
                   {index < steps.length - 1 && (
                     <div className="lg:hidden flex justify-center my-4">
                       <svg
-                        className="w-6 h-6 text-amber-600"
+                        className="w-6 h-6 text-cyan-600"
                         fill="none"
                         stroke="currentColor"
                         viewBox="0 0 24 24"
@@ -147,7 +147,7 @@ const HowItWorks = () => {
                 we&apos;re here to guide you every step of the way.
               </p>
               <div className="flex flex-wrap gap-4">
-                <button className="px-6 py-3 bg-amber-700 hover:bg-amber-800 text-white font-semibold rounded-lg transition-colors duration-200 shadow-md">
+                <button className="px-6 py-3 bg-cyan-700 hover:bg-cyan-800 text-white font-semibold rounded-lg transition-colors duration-200 shadow-md">
                   Start Searching
                 </button>
                 <button className="px-6 py-3 bg-white hover:bg-stone-50 text-stone-900 font-semibold rounded-lg transition-colors duration-200 border-2 border-stone-900">
@@ -158,8 +158,8 @@ const HowItWorks = () => {
 
             {/* Stats */}
             <div className="grid grid-cols-2 gap-6">
-              <div className="text-center p-6 bg-amber-50 rounded-lg">
-                <div className="text-3xl lg:text-4xl font-bold text-amber-700 mb-2">
+              <div className="text-center p-6 bg-cyan-50 rounded-lg">
+                <div className="text-3xl lg:text-4xl font-bold text-cyan-700 mb-2">
                   24/7
                 </div>
                 <div className="text-sm text-stone-600">Support Available</div>
@@ -176,8 +176,8 @@ const HowItWorks = () => {
                 </div>
                 <div className="text-sm text-stone-600">Average Response</div>
               </div>
-              <div className="text-center p-6 bg-amber-50 rounded-lg">
-                <div className="text-3xl lg:text-4xl font-bold text-amber-700 mb-2">
+              <div className="text-center p-6 bg-cyan-50 rounded-lg">
+                <div className="text-3xl lg:text-4xl font-bold text-cyan-700 mb-2">
                   5K+
                 </div>
                 <div className="text-sm text-stone-600">Happy Clients</div>
@@ -189,9 +189,9 @@ const HowItWorks = () => {
         {/* Decorative Pattern */}
         <div className="mt-12 flex justify-center">
           <div className="flex gap-2">
-            <div className="w-2 h-2 bg-amber-600 rounded-full"></div>
-            <div className="w-2 h-2 bg-amber-500 rounded-full"></div>
-            <div className="w-2 h-2 bg-amber-400 rounded-full"></div>
+            <div className="w-2 h-2 bg-cyan-600 rounded-full"></div>
+            <div className="w-2 h-2 bg-cyan-500 rounded-full"></div>
+            <div className="w-2 h-2 bg-cyan-400 rounded-full"></div>
           </div>
         </div>
       </div>
